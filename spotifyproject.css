@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+body{
+    background-color: antiquewhite;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+  list-style-type:none ;
+  height: 60px;
+  background-color: black;
+  color: white;
+}
+nav ul li{
+    padding: 0 12px;
+}
+.brand img{
+    width: 44px;
+    padding:0 8px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+}
+.container{
+    height: 35vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    margin: 23px auto;
+    width: 75%;
+    border-radius: 12px;
+    padding: 30px;
+    background-image: url(bg.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.bottom{
+ position: fixed;
+ height: 140px;
+ background-color: black;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: white;
+ flex-direction: column;
+bottom: 0%;
+width: 100vw;
+ 
+}
+.icon{
+    margin-top: 14px;
+}
+.icon i{
+    cursor: pointer;
+}
+#myProgressBar{
+    width: 80vw;
+    text-align: center;
+}
